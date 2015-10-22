@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from linear_algebra import squared_distance, vector_mean, distance
 import math, random
 import matplotlib.image as mpimg
